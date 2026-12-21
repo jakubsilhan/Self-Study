@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=82.0.1", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "morse_translator"
+description = "morse_translator package for translating morse code back and forth"
+version = "0.1.0"
+readme = "README.md"
+authors = [
+    { name = "Jakub Šilhán" }
+]
+dependencies = [
+]
+
+[project.scripts]
+morse-translator = "morse_translator.__main__:main"
